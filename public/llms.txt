@@ -1,7 +1,7 @@
 # futureproof
 
 > futureproof is an AI-adoption advisory focused on small- and medium-size businesses.  
-> We turn “AI complexity into competitive advantage” by guiding organisations through opportunity discovery, readiness assessment, road-mapping, vendor selection, pilot execution, and impact measurement. Clients see measurable results within days, backed by 28 years of solution-building experience and work with 6 Fortune 100 companies.1
+> We turn “AI complexity into competitive advantage” by guiding organisations through opportunity discovery, readiness assessment, road-mapping, vendor selection, pilot execution, and impact measurement. Clients see measurable results within days, backed by 30 years of solution-building experience and work with 6 Fortune 100 companies.1
 
 Since LLMs benefit from concise, well-structured context, the pages listed below are the best single-hop sources to understand our services, methodology and proof-points.  
 Where a **`.md`** version is not yet available, the canonical HTML URL is provided; we plan to add Markdown mirrors at the same paths with the suffix `.md`, as recommended by the spec. Feel free to skip the **Optional** section if you have a tight context budget.

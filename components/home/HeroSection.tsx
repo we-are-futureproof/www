@@ -74,9 +74,9 @@ export default function HeroSection({}: HeroSectionProps) {
               <ArrowRight className="ml-2" />
             </Button>
             <p className="mt-4 xl:mt-6 text-base sm:text-lg md:text-xl text-gray-700 py-4 sm:py-6 md:py-8 pl-0 sm:pl-2">
-              <span className="hidden md:inline"> • </span><strong>28 years</strong> building solutions that solve business problems
+              <span className="hidden md:inline"> • </span><strong>30 years</strong> building solutions that solve business problems
               <br className="hidden md:block" /><span className="inline"> • </span>
-              <strong>80+ commercial clients</strong> including six of the Fortune 100
+              <strong>120 corporate engagements</strong> including six of the Fortune 100
               <br className="hidden md:block" /><span className="inline"> • </span>
               <strong>Small and Medium Businesses (SMBs)</strong> see impact within days
             </p>

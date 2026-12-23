@@ -18,7 +18,7 @@ const SOLUTION_ITEMS: SolutionItem[] = [
     number: "01",
     descriptionPart1: "We use a structured, phase-based approach",
     descriptionPart2:
-      "developed over 20+ years of building custom solutions for clients around the world.",
+      "developed over 30 years of building custom solutions for clients around the world.",
   },
   {
     number: "02",
