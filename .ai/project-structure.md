@@ -13,7 +13,7 @@
 
 ### Key Files
 
-- `package.json` - Dependencies (Next.js 15.1.0, React 19) and scripts
+- `package.json` - Dependencies (Next.js 15.5.31, React 19) and scripts
 - `next.config.mjs` - Next.js configuration
 - `tailwind.config.ts` - Tailwind CSS configuration
 

@@ -2,7 +2,7 @@
 
 ## Core Technologies
 
-- **Framework**: [Next.js 15.1.0](https://nextjs.org/) - React framework with SSR and SSG capabilities
+- **Framework**: [Next.js 15.5.31](https://nextjs.org/) - React framework with SSR and SSG capabilities
 - **Language**: [TypeScript](https://www.typescriptlang.org/) - Statically typed JavaScript
 - **Styling**: [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework
 - **Package Manager**: [pnpm](https://pnpm.io/) - Fast, disk space efficient package manager

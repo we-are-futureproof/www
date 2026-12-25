@@ -1,19 +1,23 @@
 import type React from "react"
 import "./globals.css"
 import type { Metadata } from "next"
-import { Space_Mono, Inter } from "next/font/google"
+import localFont from "next/font/local"
 import { siteConfig, defaultOpenGraph, defaultTwitter } from "../lib/seo-config"
 import { PostHogProvider } from "../components/PostHogProvider"
 
-const spaceMono = Space_Mono({
-  weight: ["400", "700"],
-  subsets: ["latin"],
+// Fonts come from npm, not next/font/google: Google Fonts sometimes returns URLs
+// without a file extension, which makes the Next.js build fail at random.
+const spaceMono = localFont({
+  src: [
+    { path: "../node_modules/@fontsource/space-mono/files/space-mono-latin-400-normal.woff2", weight: "400" },
+    { path: "../node_modules/@fontsource/space-mono/files/space-mono-latin-700-normal.woff2", weight: "700" },
+  ],
   variable: "--font-space-mono",
 })
 
-const inter = Inter({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
+const inter = localFont({
+  src: "../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2",
+  weight: "100 900",
   variable: "--font-inter",
 })
 

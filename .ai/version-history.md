@@ -79,5 +79,5 @@ This document tracks the notable changes and updates to the futureproof website 
 
 - The project is using pnpm for package management
 - React 19 has been implemented for improved performance
-- Next.js 15.1.0 is being used for the framework
+- Next.js 15.5.31 is being used for the framework
 - The project uses custom React components
