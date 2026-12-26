@@ -6,6 +6,8 @@ import Link from "next/link"
 import ServicesMegaMenu from "./ServicesMegaMenu"
 import MobileMenu from "./MobileMenu"
 import HeaderNavItem from "./HeaderNavItem"
+import OfferLink from "./OfferLink"
+import { offers } from "../lib/data/offers"
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -77,28 +79,35 @@ export default function Header() {
         <Link href="/" className="text-2xl font-bold">
           we are futureproof
         </Link>
-        <nav className="hidden md:flex space-x-8">
-          <div 
-            ref={servicesMenuRef}
-            onMouseEnter={() => {
-              cancelCloseMenu();
-              setServicesMenuOpen(true);
-            }}
-            onMouseLeave={closeMenuWithDelay}
-          >
-            <HeaderNavItem 
-              label="SERVICES" 
-              isActive={servicesMenuOpen}
-              hasSubmenu={true}
-              onClick={toggleServicesMenu}
-              withBackground={true}
-            />
-          </div>
+        <nav className="hidden lg:flex space-x-2">
+          {offers.map((offer) => offer.id === "projects" ? (
+            <div
+              key={offer.id}
+              ref={servicesMenuRef}
+              onMouseEnter={() => {
+                cancelCloseMenu();
+                setServicesMenuOpen(true);
+              }}
+              onMouseLeave={closeMenuWithDelay}
+            >
+              <HeaderNavItem 
+                label="PROJECTS" 
+                isActive={servicesMenuOpen}
+                hasSubmenu={true}
+                onClick={toggleServicesMenu}
+                withBackground={true}
+              />
+            </div>
+          ) : (
+            <OfferLink key={offer.id} offer={offer} location="header" className="px-4 py-3 uppercase hover:underline">
+              {offer.name}
+            </OfferLink>
+          ))}
           <Link href="/case-studies" className="hover:underline">
             <HeaderNavItem label="CASE STUDIES" />
           </Link>
         </nav>
-        <button className="md:hidden" onClick={toggleMobileMenu} aria-label="Toggle menu">
+        <button className="lg:hidden" onClick={toggleMobileMenu} aria-label="Toggle menu">
           {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </button>
       </div>

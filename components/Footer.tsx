@@ -3,13 +3,15 @@
 import Link from "next/link"
 import { Linkedin, Youtube, Twitter } from "lucide-react"
 import { usePostHog } from "posthog-js/react"
+import OfferLink from "./OfferLink"
+import { offers } from "../lib/data/offers"
 
 export default function Footer() {
   const posthog = usePostHog()
   return (
     <footer className="border-b border-black bg-black text-white">
       <div className="container mx-auto px-4 py-8 md:py-12">
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
           <div className="col-span-2 md:col-span-1 mb-4 md:mb-0">
             <h3 className="text-lg md:text-xl font-bold mb-3 md:mb-4">we are futureproof</h3>
             <p className="mb-3 md:mb-4 text-sm md:text-base">and you should be too</p>
@@ -46,6 +48,18 @@ export default function Footer() {
                 <Twitter size={20} />
               </a>
             </div>
+          </div>
+          <div className="col-span-2 md:col-span-1">
+            <h4 className="font-bold mb-3 md:mb-4 text-base md:text-base">WORK WITH US</h4>
+            <ul className="space-y-1 md:space-y-2 text-sm md:text-base">
+              {offers.map((offer) => (
+                <li key={offer.id}>
+                  <OfferLink offer={offer} location="footer" className="hover:underline inline-block py-0.5">
+                    {offer.name}
+                  </OfferLink>
+                </li>
+              ))}
+            </ul>
           </div>
           <div>
             <h4 className="font-bold mb-3 md:mb-4 text-base md:text-base">SERVICES</h4>
