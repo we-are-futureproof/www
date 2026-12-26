@@ -6,6 +6,7 @@ import Footer from "../components/Footer"
 
 // Import homepage section components
 import Header from "../components/Header"
+import OfferChoices from "../components/home/OfferChoices"
 import HeroSection from "../components/home/HeroSection"
 import ProblemSection from "../components/home/ProblemSection"
 import SolutionSection from "../components/home/SolutionSection"
@@ -23,6 +24,9 @@ export default function HomePage() {
     <div className="min-h-screen bg-white text-black font-mono">
       {/* Header */}
       <Header />
+
+      {/* The three ways to work with us */}
+      <OfferChoices />
 
       {/* Hero Section */}
       <HeroSection />
