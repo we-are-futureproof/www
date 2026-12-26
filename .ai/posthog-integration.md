@@ -93,7 +93,7 @@ The rewrites handle all PostHog endpoint types:
 ## Dependencies Added
 
 - `posthog-js@1.236.0` - Client-side library
-- `posthog-node@4.11.4` - Server-side library
+- `posthog-node@6.13.5` - Server-side library
 - Supporting libraries:
   - `core-js@3.41.0`
   - `fflate@0.4.8`

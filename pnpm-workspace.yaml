@@ -1,0 +1,7 @@
+allowBuilds:
+  core-js: false
+  sharp: true
+
+# Next.js pins postcss 8.4.31, which has high-severity advisories.
+overrides:
+  next>postcss: ^8.5.35
